@@ -2,7 +2,7 @@
 
 An industrial electrical schematic illustrating a **3-phase motor drive and brake control circuit** (`004.dwg`), designed in **AutoCAD Electrical**. This repository includes the native CAD source drawing alongside browser-friendly PNG and PDF exports for quick inspection without requiring CAD software.
 
-![3-Phase Motor Control Schematic](docs/004-schematic.png)
+![3-Phase Motor Control Schematic]<img width="959" height="572" alt="image" src="https://github.com/user-attachments/assets/b835539e-1983-45ec-b20b-31db4692d281" />
 
 ## Project Overview
 
